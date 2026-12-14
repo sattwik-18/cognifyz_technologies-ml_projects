@@ -1,0 +1,46 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Datasets and third-party task documents (excluded for licensing/privacy)
+data/*.csv
+data/*.xlsx
+data/*.json
+*.csv
+*.pdf
+
+# Trained model binaries (large binary files generated locally)
+models/*.joblib
+models/*.pkl
+
+# Generated local outputs (charts for README live in assets/)
+outputs/*
+!outputs/README.md
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables, secrets & logs
+.env
+.env.*
+*.log
+
